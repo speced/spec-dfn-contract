@@ -29,6 +29,6 @@
     "karma-jasmine": "^4.0.1",
     "karma-jasmine-html-reporter": "^1.7.0",
     "karma-spec-reporter": "^0.0.32",
-    "respec": "^26.12.1"
+    "respec": "^37.5.0"
   }
 }
